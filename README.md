@@ -17,9 +17,9 @@ Coloco-me à disposição para o que for necessário
 # Skillsoft Compliance Solutions   
 [Skillsoft](https://www.skillsoft.com/)
 
-| Data           	| Certificado 	| Curso                                                                                        	| Carga Horária 	|
-|----------------	|-------------	|----------------------------------------------------------------------------------------------	|---------------	|
-| 16/02/2021	    | 26039543 	    |Curso de Capacitação de Ergonomia                                                             	| 2 horas        	|
+| Data           	| Certificado 	| Curso                                                                                       	| Carga Horária 	|
+|----------------	|-------------	|---------------------------------------------------------------------------------------------	|---------------	|
+| 16/02/2021	    | 26039543 	    |Curso de Capacitação de Ergonomia                                                            	| 2 horas        	|
 | 09/03/2021	    | 27225177	    |Code of Ethics and Business Conduct Awareness Training & Certification                        	| 2 horas        	|
 | 29/03/2021 		  | 5284107       |Taking Security Home: Working Remotely				                        	                        | 2 horas        	|
 | 29/03/2021 		  | 5391345	      |Information Security Policy - All Associates			                        	                    | 2 horas        	|
@@ -41,26 +41,26 @@ Coloco-me à disposição para o que for necessário
 | 22/11/2021	  	| 712615	      |Engenharia Social: Técnicas de Persuasão para invasão de Privacidade (LGPD)	               	  | 2 horas        	|
 | 11/12/2021		  | 		          |Expo LGPD 2021 ANPPD Associação Nacionado dos Profissionais de Privacidade de Dados           	| 7 horas        	|
 | 13/12/2021		  | 727180	      |ISO/IEC 27032 para DPOs – Padrão de Segurança Cibernética		                     	            | 2,5 horas      	|
-| 12 e 13/01/2022 | 805017	      |Adequação à LGPD adotando o Sistema de Gestão de Proteção de Dados (SGPD)                     	| 4 horas        	|
-| 29/09/2022  |1751933	|Importância dos Controles ISO/IEC27001:2022 na Governança de Privacidade desde a Concepção e por Padrão 	| 1.5 horas      	|
+| 12 e 13/01/2022 | 805017	      |Adequação à LGPD adotando o Sistema de Gestão de Proteção de Dados (SGPD)                   	| 4 horas        	|
+| 29/09/2022  |1751933	|Importância dos Controles ISO/IEC27001:2022 na Governança de Privacidade desde a Concepção e por Padrão 	| 1,5 horas     	|
 | 04 e 05/01/2023 |1892728	      |Imersão Profissional em ESG                                                                  	| 5 horas       	|
 | 12/01/2023      |1912805	      |Workshop Metas Poderosas                                                                       | 2 horas       	|
 | 15 e 16/02/2023 |2058833	      | Jornada do Novo Gestor de Privacidade                                                         | 4 horas       	|
 | 23/02/2023      |2059405	      | Os principais pontos de investigação em celulares em relação ao vazamento de dados            | 4 horas       	|
-| 14/03/2023      |2061775        | Masterclass Técnicas de Investigação para DPOs                                                | 3 horas       	|
-| 18 e 19/04/2023 |2130565        | Imersão Profissional de Privacidade LGPD                                                      | 5 horas       	|
-| 04/05/2023      |2152981        | Chat GPT e a Produção de Conteúdo                                                             | 2 horas       	|
-| 17/05/2023      |2153353        | A inteligência artificial sob o ponto de vista ética                                          | 1.5 horas      	|
-| 13/06/2023      |2186772        | Técnicas de Investigação para DPOs                                                            | 2.5 horas      	|
-| 13/07/2023      |2222677        | Entendendo a 1ª Multa da LGPD ANPD                                                            | 2.5 horas      	|
-| 18 e 19/07/2023 |2222285        | Imersão Profissional de Privacidade LGPD                                                      | 5 horas      	  |
-| 06 e 07/02/2024 |2632203        | Profissional de Privacidade LGPD + Inteligência Artificial                                    | 5 horas      	  |
-| 12/03/2024      |2667827        | PNCiber Política Nacional de Cibersegurança                                                   | 2.5 horas   	  |
-| 02/07/2024      |2727040        | Inteligência Artificial Aplicada na Gestão de Projetos                                        | 1.5 horas   	  |
-| 06, 07 e 08/08/2024      |2733905        | Imersão Inteligência Artificial para Líderes e Gestores                              | 8 horas   	    |
-| 22 e 23/09/2025 |3159005        | Gestão de Incidentes de Serviços de TI com ITIL 4                                             | 5 horas   	    |
-| 29/09/2025      |3161567        | Materializando a atuação do SOC Security Operations Center                                    | 2 horas   	    |
-| 17/10/2025      |3166377        | Masterclass Atuação Forense Digital                                                           | 2 horas   	    |
+| 14/03/2023      |2061775        | Masterclass Técnicas de Investigação para DPOs                                               | 3 horas       	|
+| 18 e 19/04/2023 |2130565        | Imersão Profissional de Privacidade LGPD                                                     | 5 horas       	|
+| 04/05/2023      |2152981        | Chat GPT e a Produção de Conteúdo                                                            | 2 horas       	|
+| 17/05/2023      |2153353        | A inteligência artificial sob o ponto de vista ética                                         | 1,5 horas     	|
+| 13/06/2023      |2186772        | Técnicas de Investigação para DPOs                                                           | 2,5 horas     	|
+| 13/07/2023      |2222677        | Entendendo a 1ª Multa da LGPD ANPD                                                           | 2,5 horas     	|
+| 18 e 19/07/2023 |2222285        | Imersão Profissional de Privacidade LGPD                                                     | 5 horas     	  |
+| 06 e 07/02/2024 |2632203        | Profissional de Privacidade LGPD + Inteligência Artificial                                   | 5 horas     	  |
+| 12/03/2024      |2667827        | PNCiber Política Nacional de Cibersegurança                                                  | 2,5 horas   	  |
+| 02/07/2024      |2727040        | Inteligência Artificial Aplicada na Gestão de Projetos                                       | 1,5 horas   	  |
+| 06, 07 e 08/08/2024      |2733905        | Imersão Inteligência Artificial para Líderes e Gestores                             | 8 horas   	    |
+| 22 e 23/09/2025 |3159005        | Gestão de Incidentes de Serviços de TI com ITIL 4                                            | 5 horas   	    |
+| 29/09/2025      |3161567        | Materializando a atuação do SOC Security Operations Center                                   | 2 horas   	    |
+| 17/10/2025      |3166377        | Masterclass Atuação Forense Digital                                                          | 2 horas   	    |
 
 
 
@@ -77,7 +77,7 @@ Coloco-me à disposição para o que for necessário
 [Conquer](https://escolaconquer.com.br/)
 | Data           	| Certificado 	| Curso                                                                                        	| Carga Horária           	|
 |----------------	|-------------	|----------------------------------------------------------------------------------------------	|-------------------------	|
-| 19/07/2022 	  	| https://conquerplus.com.br/certificates/1610cdb6-7853-417e-b39e-4c1bdd6978e7?enrollment=4616463               |PNL para Líderes	| 4 horas	|					         
+| 19/07/2022 	  	| https://conquerplus.com.br/certificates/1610cdb6-7853-417e-b39e-4c1bdd6978e7?enrollment=4616463              |PNL para Líderes	| 4 horas	|					         
 |20/07/2022		  | https://conquerplus.com.br/certificates/75ace360-ab9c-4483-a23c-e9f39261a118?enrollment=4628427 	|A Linguagem dos Bancos de Dados| 10 horas|
 | 05/08/2023		  | https://conquerplus.com.br/certificates/49ccb388-1e8e-49fa-a538-fbe99bd0c005?enrollment=4834060	|Análise de Dados e Power Bi    | 10 horas|
 
@@ -168,8 +168,8 @@ Coloco-me à disposição para o que for necessário
 # Hackers do Bem 
 [Hackers do Bem](https://hackersdobem.org.br/)
 | Data           	| Certificado 	                        | Curso                                   	                            | Carga Horária 	|
-|----------------	|------------------------------------ 	|----------------------------------------------------------------------	|---------------	|
-| 08 a 24/02/2024	|68                                     |Nivelamento do Programa Hackers do Bem - Formação em Cibersegurança    |80 horas       	|
+|----------------	|------------------------------------ 	|---------------------------------------------------------------------	|---------------	|
+| 08 a 24/02/2024	|68                                    |Nivelamento do Programa Hackers do Bem - Formação em Cibersegurança   |80 horas       	|
 
 
 # ABES - Associação Brasileira das Empresas de Software
@@ -181,7 +181,7 @@ Coloco-me à disposição para o que for necessário
 # EVG - Escola Virtual do Governo
 [EVG](https://www.escolavirtual.gov.br/)
 | Data           	| Certificado 	                        | Curso                                   	                            | Carga Horária 	|
-|----------------	|------------------------------------ 	|----------------------------------------------------------------------	|---------------	|
+|----------------	|------------------------------------ 	|---------------------------------------------------------------------	|---------------	|
 | 30/04/2024 a 01/05/2024	|fiKV12827367EYqc |Princípios do Design Thinking e Inovação em Governo |10 horas   	|
 | 29/08/2025 a 31/08/2025	|ETF718613069x0oI |Inteligência Artificial – Aplicações no Governo Federal | 8 horas   	|
 | 08/09/2025 a 09/09/2025	|Cz4J18753419Lgk9 |Scrum no Contexto do Serviço Público | 15 horas   	|
@@ -196,25 +196,25 @@ Coloco-me à disposição para o que for necessário
 
 # Alura
 [Alura](https://www.alura.com.br/)
-| Data           	| Certificado 	      |            Curso                                      	                        | Carga Horária 	|
-|----------------	|------------------  	|------------------------------------------------------------------------------   |---------------	|
-| 02 a 06/09/2024	|                     |Imersão Dev com Google Gemini https://humor-de-bits.vercel.app/                  |4 horas        	|
-| 25/04/2025     	|                     |ChatGPT: Produtividade Otimizando sua rotina com inteligência artificial         |6 horas        	|
-| 29/04/2025	    |                     |ChatGPT: Desvendando a IA em Conversas e suas Aplicações                         |8 horas   	      |
-| 02/05/2025    	|                     |ChatGPT: Otimizando a Qualidade dos Resultados                                   |8 horas          |
+| Data           	| Certificado 	      |            Curso                                      	                         | Carga Horária 	|
+|----------------	|------------------  	|------------------------------------------------------------------------------  |---------------	|
+| 02 a 06/09/2024	|                     |Imersão Dev com Google Gemini https://humor-de-bits.vercel.app/                 |4 horas        	|
+| 25/04/2025     	|                     |ChatGPT: Produtividade Otimizando sua rotina com inteligência artificial        |6 horas        	|
+| 29/04/2025	    |                     |ChatGPT: Desvendando a IA em Conversas e suas Aplicações                         |8 horas   	     |
+| 02/05/2025    	|                     |ChatGPT: Otimizando a Qualidade dos Resultados                                   |8 horas         |
 | 02/05/2025	    |                     |ChatGPT: Copywriting Criando Textos Persuasivos com Inteligência Artificial      |8 horas        	|
 | 14/05/2025	    |                     |Liderança Aprendendo Sobre a Missão e Propósito de Liderar Pessoas               |6 horas        	|
-| 23/05/2025	    |                     |Liderança Ambidestra Buscando Inovação e Resultados                              |8 horas         	|
+| 23/05/2025	    |                     |Liderança Ambidestra Buscando Inovação e Resultados                              |8 horas        	|
 | 04/10/2025	    |                     |PHP Criando sua Aplicação                                                        |8 horas        	|
-| 08/10/2025      |                     |Power Automate Criando fluxos de trabalho automatizados e otimizando rotinas     |8 horas          |
+| 08/10/2025      |                     |Power Automate Criando fluxos de trabalho automatizados e otimizando rotinas    |8 horas         |
 | 11/10/2025	    |                     |Copilot Pro: aprendendo a utilizar as funcionalidades                            |8 horas        	|
 | 22/10/2025	    |                     |DevOps Explorando conceitos, comandos e scripts no Linux CLI                     |8 horas        	|
 | 25/10/2025	    |                     |DevOps Trabalhando com tráfego seguro em comunicações web                        |6 horas        	|
 | 28/10/2025	    |                     |DevOps Trabalhando com repositórios no GitHub                                    |8 horas        	|
 | 29/10/2025	    |                     |DevOps Construindo e gerindo containers com o Docker                             |8 horas        	|
-| 29/10/2025	    |                     |Começando com Devops                                                             |33 horas        	|
+| 29/10/2025	    |                     |Começando com Devops                                                             |33 horas       	|
 | 30/10/2025	    |                     |Shift Left e DevOps: otimizando o ciclo de desenvolvimento de software           |2 horas        	|
-| 31/10/2025	    |                     |Curso Redes e Protocolos fundamentos da web                                      |20 horas        	|
+| 31/10/2025	    |                     |Curso Redes e Protocolos fundamentos da web                                      |20 horas       	|
 | 11/12/2025	    |                     |Integração Contínua: pipelines e testes automatizados com GitHub Actions         |8 horas        	|
 | 16/12/2025	    |                     |Integração Contínua: Pipeline Docker no Github Actions                           |8 horas        	|
 | 17/12/2025	    |                     |Integração Contínua: Pipeline de entrega e implementação contínua na EC2         |8 horas        	|
@@ -223,8 +223,8 @@ Coloco-me à disposição para o que for necessário
 | 22/12/2025	    |                     |Integração Contínua: automatizando a entrega no Kubernetes                       |8 horas        	|
 | 23/12/2025	    |                     |Infraestrutura como código: preparando máquinas na AWS com Ansible e Terraform   |8 horas        	|
 | 26/12/2025	    |                     |Ansible: implementando sua infraestrutura como código                            |8 horas        	|
-| 29/12/2025	    |                     |Docker: criando e gerenciando containers                                         |10 horas        	|
-| 30/12/2025	    |                     |Observabilidade: coletando métricas de uma aplicação com Prometheus              |10 horas        	|
+| 29/12/2025	    |                     |Docker: criando e gerenciando containers                                         |10 horas       	|
+| 30/12/2025	    |                     |Observabilidade: coletando métricas de uma aplicação com Prometheus              |10 horas       	|
 | 02/01/2026	    |                     |SRE: entenda a confiabilidade dos sistemas                                       |8 horas        	|
 | 04/01/2026	    |                     |Monitoramento: Prometheus, Grafana e Alertmanager                                |8 horas        	|
 | 04/01/2026	    |                     |Carreira SRE: Boas-vindas e primeiros passos                                     |2 horas        	|
@@ -233,13 +233,18 @@ Coloco-me à disposição para o que for necessário
 | 16/02/2026	    |                     |LangChain: Técnicas Avançadas de RAG                                             |8 horas        	|
 | 02/03/2026	    |                     |LangGraph: Orquestrando agentes e multiagentes                                   |8 horas        	|
 | 04/03/2026	    |                     |Model Context Protocol (MCP): integração e otimização em agentes de IA           |8 horas        	|
-| 23/04/2026	    |                     |Power BI: analisando dados de forma inteligente                                  |12 horas        	|
-| 24/04/2026	    |                     |Confiabilidade: centralizando logs com Grafana                                   |12 horas        	|
+| 23/04/2026	    |                     |Power BI: analisando dados de forma inteligente                                  |12 horas       	|
+| 24/04/2026	    |                     |Confiabilidade: centralizando logs com Grafana                                   |12 horas       	|
 | 04/05/2026	    |                     |Power BI: conceitos do uso de DAX                                                |8 horas        	|
 | 12/05/2026	    |                     |Power BI: modelagem de dados                                                     |8 horas        	|
 | 26/05/2026	    |                     |Power BI: dashboards interativos e análise de dados                              |6 horas        	|
 | 23/06/2026	    |                     |Claude para Vibe Analytics: análise de dados, insights e decisões                |8 horas        	|
-| 06/07/2026	    |                     |Automação de processos com n8n: modelagem de fluxos e integração de sistemas     |12 horas        	|
+| 06/07/2026	    |                     |Automação de processos com n8n: modelagem de fluxos e integração de sistemas     |12 horas       	|
+|21 a 28/10/2026 |                     |Automação de processos com n8n: coleta e análise de dados                        |4 horas        	|
+|28 a 09/11/2026 |                     |Automação de processos com n8n: integração de bases de conhecimento              |4 horas        	|
+|09/11/2026      |                     |Automação de processos com n8n: integração de APIs REST                          |8 horas        	|
+|09 a 12/11/2026 |                     |Automação de processos com n8n: multiagentes, guardrails e subworkflows          |6 horas        	|
+|17/11/2026      |                     |Claude Cowork: produtividade e gestão de projetos inteligente                    |6 horas        	|
 
 
 
@@ -247,7 +252,7 @@ Coloco-me à disposição para o que for necessário
 [DevSuperior](https://devsuperior.com.br/)
 | Data           	| Projeto 	                            | Curso                                	                            | Carga Horária 	|
 |----------------	|---------------------------------------|-----------------------------------------------------------------	|---------------	|
-| 11 a 17/11/2024	|DSList - Gerenciador de Listas de Jogos|Intensivão Java Spring                                             |7 horas   	      |
+| 11 a 17/11/2024	|DSList - Gerenciador de Listas de Jogos|Intensivão Java Spring                                            |7 horas   	      |
 
 # Sucuri Hacker Club 
 [SucuriHC](https://sucurihc.org)
@@ -260,39 +265,40 @@ Coloco-me à disposição para o que for necessário
 |	26/06/2024|https://sucurihc.org/blog/ultima-chance-como-impedir-que-a-meta-use-seus-dados-para-treinar-ia/|
 |	12/09/2024|https://sucurihc.org/blog/como-a-ia-e-a-ciberseguranca-podem-te-ajudar-a-desmascarar-fake-news-nas-eleicoes/|
 |	13/09/2025|https://sucurihc.org/blog/importancia-simples-nao-sei-tecnologia/|
-|20/09/2026 |https://sucurihc.org/blog/da-conscientizacao-a-pratica-minha-experiencia-na-primeira-turma-de-ctf/|
+| 20/09/2026|https://sucurihc.org/blog/da-conscientizacao-a-pratica-minha-experiencia-na-primeira-turma-de-ctf/|
 
 |Data       |Palestra                    | Carga Horária |
 |----------	|----------------------------|---------------|
-|26/03/2026 |Segurança Digital Pessoal   | 2,5           |
-|09/04/2026 |Contabilidade Na TI         | 2,5           |
-|23/04/2026 |Pentest Com IA              | 2,5           |
-|07/05/2026 |Pentest Com IA Na Pratica   | 2,5           |
-|20/05/2026 |Service Workers             | 2,5           |
-|09/07/2026 |Communit Lab                | 2,5           |
-|23/07/2026 |Caido AI Driven	           | 2,5           |
-|06/08/2026 |Wazuh Ferramenta Blue Team  | 2,5           |
-|20/08/2026 |Workshop Caido AI Driven	   | 2,5           |
+|26/03/2026 |Segurança Digital Pessoal   | 2,5 horas     |
+|09/04/2026 |Contabilidade Na TI         | 2,5 horas     |
+|23/04/2026 |Pentest Com IA              | 2,5 horas     |
+|07/05/2026 |Pentest Com IA Na Pratica   | 2,5 horas     |
+|20/05/2026 |Service Workers             | 2,5 horas     |
+|09/07/2026 |Communit Lab                | 2,5 horas     |
+|23/07/2026 |Caido AI Driven	            | 2,5 horas     |
+|06/08/2026 |Wazuh Ferramenta Blue Team  | 2,5 horas     |
+|20/08/2026 |Workshop Caido AI Driven	   | 2,5 horas     |
+|20/09/2026 |PANTINOW Tech Summit 2026	  | 10  horas     |
  
 
 # ANETI
 [ANETI](https://aneti.org.br/)
 | Data           	| Certificado 	                        | Curso                                   	                            | Carga Horária 	|
-|----------------	|------------------------------------ 	|----------------------------------------------------------------------	|---------------	|
-| 04/02/2025	|IK37-CC4T-KE8U-YHCM-MH9|ITIL (Information Technology Infrastructure Library) versão 4                              |2.5 horas      	|
+|----------------	|------------------------------------ 	|----------------------------------------------------------------------|---------------	|
+| 04/02/2025	|IK37-CC4T-KE8U-YHCM-MH9|ITIL (Information Technology Infrastructure Library) versão 4                             |2,5 horas      	|
 
 # DESECSECURITY
 [DESECSECURITY](https://academy.desecsecurity.com/login/)
 | Data           	| Certificado 	                        | Curso                                   	                            | Carga Horária 	|
-|----------------	|------------------------------------ 	|----------------------------------------------------------------------	|---------------	|
-| 08/02/2025    	|INYL-IFLVE-LLYT                        |Introdução ao Pentest na Prática                                       |2 horas        	|
+|----------------	|------------------------------------ 	|---------------------------------------------------------------------	|---------------	|
+| 08/02/2025    	|INYL-IFLVE-LLYT                        |Introdução ao Pentest na Prática                                      |2 horas        	|
 
 
 # QAZANDO
 [QAZANDO](https://qazando.com.br/)
 | Data           	| Certificado 	                        | Curso                                   	                            | Carga Horária 	|
-|----------------	|------------------------------------ 	|----------------------------------------------------------------------	|---------------	|
-| 10 a 13/03/2025	|https://www.certifyme.com.br/qazando/1741563873232 |Bootcamp QA Automation                                     |8 horas         	|
+|----------------	|------------------------------------ 	|---------------------------------------------------------------------	|---------------	|
+| 10 a 13/03/2025	|https://www.certifyme.com.br/qazando/1741563873232 |Bootcamp QA Automation                                   |8 horas        	|
 
 
 
